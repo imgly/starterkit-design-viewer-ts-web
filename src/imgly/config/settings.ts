@@ -32,7 +32,6 @@ export function setupSettings(cesdk: CreativeEditorSDK): void {
   // Prevent adding new blocks to the scene
   engine.editor.setGlobalScope('editor/add', 'Deny');
 
-  // Prevent selecting blocks for editing
   engine.editor.setGlobalScope('editor/select', 'Deny');
   // #endregion
 

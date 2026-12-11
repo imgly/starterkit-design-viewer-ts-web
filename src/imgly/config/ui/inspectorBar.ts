@@ -62,6 +62,8 @@ export function setupInspectorBar(cesdk: CreativeEditorSDK): void {
   //     /* ============================== */
   //     'ly.img.fill.inspectorBar',
   //     'ly.img.stroke.inspectorBar',
+  //     'ly.img.text.highlight.inspectorBar',
+  //     'ly.img.separator',
   //     'ly.img.text.background.inspectorBar',
   //     'ly.img.text.path.inspectorBar',
   //     'ly.img.separator',
@@ -122,6 +124,7 @@ export function setupInspectorBar(cesdk: CreativeEditorSDK): void {
       'ly.img.separator',
       'ly.img.vectorEdit.bendMode.inspectorBar',
       'ly.img.vectorEdit.mirrorMode.inspectorBar',
+      'ly.img.vectorEdit.reverseDirection.inspectorBar',
       'ly.img.separator',
       'ly.img.vectorEdit.done.inspectorBar'
     ]
